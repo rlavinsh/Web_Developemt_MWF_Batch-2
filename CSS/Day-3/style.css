@@ -1,0 +1,27 @@
+h1 {
+  color: rgba(46, 43, 185, 1);
+}
+
+h2 {
+  /* background-color: blueviolet; */
+  /* background-color: #ffffff; */
+  /* background-color: #345fd3; */
+
+  background-color: hsl(350, 70%, 50%);
+}
+/* By using a Name
+Using rgb  -> 0-255
+using rgba-> 
+a-> stands on alpha and the value lies in the range of 0 to 1
+
+Hexcode apke Hexadecimal values hoti hein -16 digit ka
+0 1 2 3 4 5 6 7 8 9 A B C D E F
+https://www.colorhunt.co/
+*/
+
+p {
+  font-size: 25px;
+  font-weight: 400;
+  font-style: italic;
+  font-family: "Courier New";
+}
