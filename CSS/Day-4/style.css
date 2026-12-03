@@ -1,0 +1,28 @@
+h1 {
+  /* text-align: center; */
+  /* text-decoration-line: underline;
+  text-decoration-color: red;
+  text-decoration-thickness: 10px;
+  text-decoration-style: wavy; */
+  /* text-decoration: solid 10px red underline; */
+  /* direction: rtl; */
+  text-align: center;
+  text-transform: lowercase;
+  text-shadow: 2px 2px 10px green;
+}
+a {
+  text-decoration: none;
+}
+
+p {
+  font-size: 22px;
+  font-weight: 500;
+  text-align: justify;
+  letter-spacing: 3px;
+  word-spacing: 20px;
+  text-indent: 300px;
+}
+
+/* text align -> The text-align property can be applied to align text in your document. (left, right, center, start,end,justify) 
+white-space -> homework
+*/
