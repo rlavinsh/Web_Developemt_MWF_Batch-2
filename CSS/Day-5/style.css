@@ -1,0 +1,29 @@
+p {
+  /* background-image: url("https://cdn.pixabay.com/photo/2023/08/08/10/50/hot-wheels-8177051_1280.jpg");
+  background-repeat: no-repeat; */
+  /* background-size: 400px 400px; */
+  /* background-size: cover;
+  background-position: center center;
+  background-attachment: fixed; */
+
+  /* background-position: center center; */
+  /* background-position: center center; */
+  /* background-size: 200px 200px; */
+
+  /* CSS Units
+  1. Absolute Units[px,cm,mm,pt,pc]
+  2.Relative Units [%,em,rem,vw,vh]
+  */
+}
+
+div {
+  height: 80px;
+  width: 50%;
+  background-color: red;
+}
+
+/* p {
+  font-size: 16px;
+  width: 100%;
+  background-color: orange;
+} */
