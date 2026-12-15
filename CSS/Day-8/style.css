@@ -1,0 +1,48 @@
+.box {
+  height: 200px;
+  width: 200px;
+  border: 2px solid black;
+  /* padding: 10px 20px 30px 40px; */
+  /* margin-left: 100px; */
+  margin: 10px 20px;
+  display: inline-block;
+}
+
+.box1 {
+  /* display: none; */
+  visibility: hidden;
+  background-color: red;
+}
+
+.box2 {
+  background-color: yellow;
+}
+
+.box3 {
+  background-color: green;
+}
+
+.span {
+  height: 150px;
+  width: 150px;
+  padding: 10px;
+  margin: 15px;
+  border: 2px solid black;
+  display: block;
+}
+
+.span1 {
+  background-color: orange;
+}
+
+.span2 {
+  background-color: aquamarine;
+}
+
+.span3 {
+  background-color: blueviolet;
+}
+
+/* Inline: ish mein height and width work nahi karte hein 
+display inline mein margin only horizontal plane par work karti hein
+*/
