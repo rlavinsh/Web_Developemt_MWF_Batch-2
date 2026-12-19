@@ -1,0 +1,35 @@
+.container {
+  background-color: bisque;
+  margin-top: 200px;
+  position: relative;
+  height: 100vh;
+}
+
+.box {
+  height: 200px;
+  width: 200px;
+  padding: 10px;
+  margin: 10px;
+  display: inline-block;
+  border: 2px solid black;
+}
+
+.box1 {
+  background-color: red;
+  /* margin-right: 200px; */
+}
+
+.box2 {
+  background-color: orange;
+  position: sticky;
+  top: 0px;
+
+  /* top: 10px; */
+  /* left: 20px; */
+  /* left: 400px; */
+  /* top: 200px; */
+}
+
+.box3 {
+  background-color: green;
+}
