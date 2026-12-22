@@ -1,0 +1,45 @@
+.box {
+  height: 100px;
+  width: 100px;
+  border: 2px solid black;
+  padding: 10px;
+  margin: 15px;
+  font-size: 25px;
+  position: relative;
+}
+
+.box1 {
+  background-color: orange;
+  z-index: 13;
+}
+
+.box2 {
+  background-color: green;
+  bottom: 50px;
+  left: 30px;
+  z-index: 12;
+}
+
+.box3 {
+  background-color: red;
+  bottom: 100px;
+  left: 50px;
+  z-index: 3;
+}
+
+#image1 {
+  float: left;
+  margin-right: 15px;
+}
+
+#image2 {
+  float: right;
+}
+
+.footer {
+  height: 40px;
+  padding: 10px;
+  border: 1px solid black;
+  background-color: skyblue;
+  clear: both;
+}
